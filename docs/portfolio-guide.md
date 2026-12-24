@@ -25,12 +25,14 @@ The previous root grouped work under `Assembly/`, `C/`, `Javascript/`, `Matlab/`
 
 Additional evidence includes dataset cleaning and aggregation in [data analysis](../Python/data-analysis/), data interchange and external-service integration in [Flask inventory](../Python/cloud-inventory/), memory management and paging in [systems coursework](../C/), and hardware interfaces in [EV3](../Python/ev3/). Treat CI checks as continuous integration evidence. The repository has no production deployment pipeline.
 
-Keep the top five featured. The Health Platform is the strongest standalone software repository candidate once team publication permissions and authentication scope are settled. Telemetry and CIFAR-100 could become standalone experiment repositories after original-data reproduction and documented installation. Keep focused sorting, assembly, and class exercises in the coursework collection.
+The Health Platform is the strongest standalone software repository candidate once team publication permissions and authentication scope are settled. Telemetry and CIFAR-100 could become standalone experiment repositories after original-data reproduction and documented installation. Keep focused sorting, assembly, and class exercises in the coursework collection.
 
 ## Results and provenance
 
 | Project | Evidence status |
 | --- | --- |
+| [Hybrid RAG](../Python/generative-ai/hybrid-rag/) | Original 40-question evaluation, per-question metrics and retrieval comparison. Hybrid retrieval achieved 97.4% fact-level Recall@5. |
+| [Generative models lab](../Python/generative-ai/generative-models/) | Original beta sweep, anomaly-flag counts and SeqGAN scores. The public notebooks include synthetic examples. |
 | Spambase | A local ten-fold rerun measured mean accuracy of 0.912 and binary F1 of 0.889 for the decision tree. |
 | Wine quality | Reproduced with the bundled data. The same holdout yielded 70.3% accuracy without SMOTE and 66.9% with SMOTE. |
 | Telemetry | The original simple autoencoder reported 0.8671 ROC-AUC and 0.1153 F1 on one channel. The current notebook uses a revised split and threshold procedure. The CPU smoke run used generated inputs. |
@@ -51,6 +53,8 @@ Install Matplotlib before running the script. It checks that the executed notebo
 
 | Project | Diagram or visual |
 | --- | --- |
+| [Hybrid RAG](../Python/generative-ai/hybrid-rag/#how-it-works) | Slide-to-answer architecture and [retrieval comparison](../Python/generative-ai/hybrid-rag/results/retrieval-comparison.png) |
+| [Generative models lab](../Python/generative-ai/generative-models/) | [Beta sweep](../Python/generative-ai/generative-models/results/lstm-beta-vae.png) and [SeqGAN diagnostic curves](../Python/generative-ai/generative-models/results/seqgan-rounds.png) |
 | [Health Platform](../Javascript/bth-health-platform/README.md#architecture) | Local architecture and grading sequence, plus the [live sign-in capture](../Javascript/bth-health-platform/docs/images/sign-in.png) |
 | [Flask inventory](../Python/cloud-inventory/README.md#request-flow) | Request and aggregation flow, plus the [synthetic inventory capture](../Python/cloud-inventory/docs/images/demo-stock-totals.png) |
 | [Telemetry](../Python/deep-learning/spacecraft-telemetry/README.md#evaluation-pipeline) | Chronological split, model training, calibration, and test evaluation |

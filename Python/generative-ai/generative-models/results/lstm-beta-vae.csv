@@ -1,0 +1,4 @@
+Beta,Reconstruction MSE,KL loss,Static flags,Dynamic flags
+0.1,0.016728,0.049542,0,0
+1.0,0.024170,0.004897,3,1
+5.0,0.044906,0.000021,18,5

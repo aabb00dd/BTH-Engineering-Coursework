@@ -7,5 +7,6 @@ This portfolio contains individual assignments, team projects, and data from ext
 - The [movie study](../Python/machine-learning/movie-performance/) documents its source and original checksum. Obtain a copy through an authorized source before reproducing the report.
 - The [COVID-19 analysis](../Python/data-analysis/covid-19/) includes a Natural Earth boundary archive with its own public-domain notice. The analysis inputs have separate provenance.
 - The [CIFAR-100](../Python/deep-learning/cifar-100-benchmark/) and [telemetry](../Python/deep-learning/spacecraft-telemetry/) workflows refer to externally supplied inputs. Consult their distribution terms and any pretrained-weight terms before redistribution.
+- The [generative models lab](../Python/generative-ai/generative-models/) and [hybrid RAG assistant](../Python/generative-ai/hybrid-rag/) credit both DV2658 team members. Obtain the lecture PDFs, lab data, and SeqGAN model inputs through authorized course access.
 
 Use synthetic fixtures for web demonstrations. Keep participant photos, account identifiers, credentials, and live submissions outside publication artifacts.

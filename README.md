@@ -1,11 +1,13 @@
 # BTH Engineering Coursework Portfolio
 
-MSc Engineering coursework in AI and Machine Learning at Blekinge Institute of Technology (BTH). The portfolio covers applied ML, data analysis, statistics, and software engineering. Project pages link to the implementation, evidence, and reproduction steps.
+MSc Engineering coursework in AI and Machine Learning at Blekinge Institute of Technology (BTH). The portfolio covers generative AI, applied ML, data analysis, statistics, and software engineering. Project pages link to the implementation, evidence, and reproduction steps.
 
 ## Featured projects
 
 | Project | Stack | Evidence |
 | --- | --- | --- |
+| [Hybrid RAG course assistant](Python/generative-ai/hybrid-rag/) | PyMuPDF, BM25, BGE, FAISS, Phi-3 | Slide-cited answers and a 40-question evaluation. Hybrid retrieval reached 97.4% fact-level Recall@5 on 36 answerable questions. |
+| [Generative models lab](Python/generative-ai/generative-models/) | TensorFlow, Keras, NLTK | LSTM beta-VAE threshold comparison and a SeqGAN analysis of the trade-off between likelihood and bigram diversity. |
 | [Spacecraft telemetry anomaly detection](Python/deep-learning/spacecraft-telemetry/) | PyTorch, scikit-learn | Two LSTM autoencoders and a K-means baseline. The original simple autoencoder achieved 0.867 ROC-AUC and 0.115 F1 on one channel. |
 | [Red wine quality classification](Python/machine-learning/wine-quality/) | scikit-learn, imbalanced-learn | A local rerun measured 70.3% holdout accuracy without SMOTE and 66.9% with it. Scaling and resampling are fit inside training folds. |
 | [CIFAR-100 benchmark](Python/deep-learning/cifar-100-benchmark/) | PyTorch, torchvision | Common splits for five architectures. EfficientNet-B0 reached 76.33% test accuracy in the original experiment. |
@@ -17,6 +19,7 @@ MSc Engineering coursework in AI and Machine Learning at Blekinge Institute of T
 
 | Area | Projects |
 | --- | --- |
+| Generative AI | [Hybrid RAG](Python/generative-ai/hybrid-rag/) combines lexical and semantic retrieval for slide-cited answers. [Generative models lab](Python/generative-ai/generative-models/) compares LSTM beta-VAE anomaly thresholds and SeqGAN diagnostics. |
 | Machine learning | [Movie performance](Python/machine-learning/movie-performance/) studies metadata and title features. [Spam classification](Python/machine-learning/spam-classification/) compares three classifiers on UCI Spambase. [Wine quality](Python/machine-learning/wine-quality/) evaluates Random Forest and SVM with fold-local SMOTE. [Classifier comparison](Python/machine-learning/classifier-comparison/) provides a CSV-driven evaluation for Decision Tree, KNN, and Random Forest. |
 | Deep learning | [Telemetry anomalies](Python/deep-learning/spacecraft-telemetry/), [CIFAR-100 benchmarking](Python/deep-learning/cifar-100-benchmark/), and coursework reports on [federated learning robustness](Python/deep-learning/federated-learning-robustness/) and [face-recognition robustness](Python/deep-learning/facial-recognition-robustness/). |
 | Data analysis and statistics | [Weather](Python/data-analysis/weather/), [COVID-19](Python/data-analysis/covid-19/), [manga ratings](Python/data-analysis/manga/), and [real estate and Olympic medals](Python/data-analysis/manhattan-and-olympics/) use pandas and statistical visualization. [Bayesian CPI forecasting](R/bayesian-cpi-forecasting-argentina/) measures forecast uncertainty. [Reservoir forecasting](R/reservoir-forecasting/) compares seasonal models. [Image analysis](Python/data-analysis/face-image-analysis/) illustrates simple intensity-based features. |
